@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+.env
+_dp_ascii.txt
